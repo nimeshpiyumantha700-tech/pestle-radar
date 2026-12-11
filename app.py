@@ -19,7 +19,7 @@ SL_GOV = ["dgi.gov.lk", "documents.gov.lk", "parliament.lk", "pmd.gov.lk", "trea
 SL_NEWS = ["economynext.com", "ft.lk", "lankabusinessonline.com", "newswire.lk", "dailymirror.lk", "newsfirst.lk", "adaderana.lk"]
 SL_TECH = ["readme.lk", "lankabusinessnews.com"]
 SL_POLICY = ["publicfinance.lk", "veriteresearch.org", "ips.lk", "arutharesearch.org"]
-INTL_FIN = ["reuters.com", "nikkei.com", "bloomberg.com", "ft.com", "wsj.com", "economist.com", "https://yahoo.com", "cnbc.com", "bbc.com"]
+INTL_FIN = ["reuters.com", "nikkei.com", "bloomberg.com", "ft.com", "wsj.com", "economist.com","https://yahoo.com", "cnbc.com", "bbc.com"]
 INTL_TECH = ["techcrunch.com", "theverge.com", "thedailyupside.com", "morningbrew.com", "cbinsights.com", "thediff.co"]
 
 PESTLE_CONFIG = {
